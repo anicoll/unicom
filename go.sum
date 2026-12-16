@@ -1438,6 +1438,8 @@ github.com/aws/aws-sdk-go-v2/service/sesv2 v1.82.0 h1:Lq1WaMMP5Wouo/p+Toy8T3vpgY
 github.com/aws/aws-sdk-go-v2/service/sesv2 v1.82.0/go.mod h1:iJ7fKkE1F+e+B9W0ZJFM+rXbMNjOPOuDAlufNdxjnB8=
 github.com/aws/aws-sdk-go-v2/service/sesv2 v1.82.1 h1:4CZOggxB8ZKj3WNVAL5bAiEUnmPHFMxD8w53KmIoqU8=
 github.com/aws/aws-sdk-go-v2/service/sesv2 v1.82.1/go.mod h1:pMzYyN1Wb3+0iWD85+LQFBpXlHxggl7To65YW3+Axys=
+github.com/aws/aws-sdk-go-v2/service/sesv2 v1.83.0 h1:nd+8XH2I/pyuZWSpDW7RVv07dCFK01C6wRlE2zh3gQY=
+github.com/aws/aws-sdk-go-v2/service/sesv2 v1.83.0/go.mod h1:pMzYyN1Wb3+0iWD85+LQFBpXlHxggl7To65YW3+Axys=
 github.com/aws/aws-sdk-go-v2/service/signin v1.0.1 h1:BDgIUYGEo5TkayOWv/oBLPphWwNm/A91AebUjAu5L5g=
 github.com/aws/aws-sdk-go-v2/service/signin v1.0.1/go.mod h1:iS6EPmNeqCsGo+xQmXv0jIMjyYtQfnwg36zl2FwEouk=
 github.com/aws/aws-sdk-go-v2/service/signin v1.0.2 h1:MxMBdKTYBjPQChlJhi4qlEueqB1p1KcbTEa7tD5aqPs=
